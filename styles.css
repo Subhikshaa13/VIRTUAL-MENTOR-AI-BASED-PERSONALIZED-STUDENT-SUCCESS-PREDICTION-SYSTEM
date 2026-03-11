@@ -1,0 +1,173 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f6f9;
+}
+
+/* LOGIN */
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(120deg, #2980b9, #6dd5fa);
+}
+
+.login-card {
+    background: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 10px;
+    background: #2980b9;
+    color: white;
+    border: none;
+}
+
+/* DASHBOARD */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #1e272e;
+    color: white;
+    position: fixed;
+    padding: 20px;
+}
+
+.sidebar a {
+    color: white;
+    display: block;
+    margin: 15px 0;
+    text-decoration: none;
+}
+
+.main {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.low { color: green; }
+.medium { color: orange; }
+.high { color: red; }
+
+.error {
+    color: red;
+}
+.career-path-map {
+  padding: 10px;
+}
+.timeline {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+.timeline-item {
+  flex: 0 0 auto;
+  width: 150px;
+  text-align: center;
+  position: relative;
+}
+.timeline-item .circle {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  background-color: #10b981; /* green */
+  color: white;
+  line-height: 40px;
+  font-weight: bold;
+  font-size: 18px;
+}
+.timeline-item.overdue .circle {
+  background-color: #ef4444; /* red */
+}
+.timeline-item.due-today .circle {
+  background-color: #f97316; /* orange */
+}
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  top: 20px;
+  right: -20px;
+  width: 40px;
+  height: 4px;
+  background: #ddd;
+  z-index: -1;
+}
+.timeline-item:last-child::after {
+  content: none;
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.analytics-item {
+  background: #f9fafb;
+  border-radius: 12px;
+  padding: 12px;
+  height: 260px;
+}
+
+.analytics-item canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+/* 🔒 Lock dashboard to single screen */
+#section-dashboard {
+  height: calc(100vh - 140px); /* header + KPI cards */
+  overflow: hidden;
+}
+
+/* Two-column layout height control */
+#section-dashboard > .row {
+  height: 100%;
+}
+
+/* Left & Right columns */
+#section-dashboard .col-lg-7,
+#section-dashboard .col-lg-5 {
+  height: 100%;
+}
+
+/* Attendance card height */
+#section-dashboard .col-lg-7 .card {
+  height: 55%;
+}
+
+/* Career + Calendar split */
+#section-dashboard .col-lg-5 .card:first-child {
+  height: 45%;
+  overflow-y: auto;
+}
+
+#section-dashboard .col-lg-5 .card:last-child {
+  height: 50%;
+  overflow: hidden;
+}
