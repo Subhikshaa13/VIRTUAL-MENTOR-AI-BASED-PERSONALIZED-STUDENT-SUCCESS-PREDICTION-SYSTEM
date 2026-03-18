@@ -1,0 +1,6 @@
+student_id,subject,credits,total_classes,attended_classes,internal_marks,quiz_avg
+1,Maths,4,60,50,78,72
+1,Physics,3,60,42,65,58
+1,DSA,4,60,48,82,80
+1,DBMS,3,60,45,70,65
+1,OS,3,60,40,60,55
